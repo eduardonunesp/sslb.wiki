@@ -1,5 +1,3 @@
-# First test SSLB and NGINX
-
 Yes, I knew, NGINX will destroy my little experiment, just to remember since the beginning it's only an experiment and some kind of self challenging. (with some dream to achieve a great performance)
 
 ## The machine
